@@ -13,4 +13,5 @@
     "installable": True,
     "depends": ["account", "base_tier_validation"],
     "data": ["views/account_move_view.xml"],
+    "pre_init_hook": "pre_init_hook",
 }
